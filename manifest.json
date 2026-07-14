@@ -1,0 +1,25 @@
+{
+  "files": {
+    "arrow_left.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/arrow_left.png",
+    "arrow_right.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/arrow_right.png",
+    "background.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/background.png",
+    "bar_full.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/bar_full.png",
+    "bottombar.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/bottombar.png",
+    "buttons.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/buttons.png",
+    "channel_border.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/channel_border.png",
+    "channel_frame.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/channel_frame.png",
+    "clock_numbers.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/clock_numbers.png",
+    "cursor.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/cursor.png",
+    "disc.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/disc.png",
+    "disc_wii.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/disc_wii.png",
+    "empty_card.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/empty_card.png",
+    "empty_frame.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/empty_frame.png",
+    "empty_slots.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/empty_slots.png",
+    "frame_cyan.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/frame_cyan.png",
+    "frame_gray.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/frame_gray.png",
+    "mail_button.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/mail_button.png",
+    "sd_card.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/sd_card.png",
+    "wave.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/wave.png",
+    "wii_button.png": "https://raw.githubusercontent.com/IvanKuria/ivans-menu-wii-pack/main/wii_button.png"
+  }
+}
